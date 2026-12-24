@@ -12,9 +12,13 @@ Explorix removes that boilerplate with one function: pass a DataFrame, choose 1 
 
 ## Installation
 
-> **Note:** Explorix `0.1.0` is currently pre-release and has not yet been published to PyPI.
+Once Explorix `0.1.0` is published on PyPI, install it with:
 
-Install locally from the repository source:
+```powershell
+pip install explorix
+```
+
+Until `0.1.0` is available on PyPI (or when installing directly from the repository source), install locally:
 
 ```powershell
 pip install .

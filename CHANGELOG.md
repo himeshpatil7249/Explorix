@@ -5,13 +5,11 @@ All notable changes to **Explorix** will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.1.0] - Unreleased
+## [0.1.0] - 2026-12-24
 
 ### Added
-- `examples/quickstart.py` runnable script demonstrating all five supported `explorix.visualize()` combinations and documentation/packaging setup for the initial `0.1.0` pre-release.
-- Public `explorix.visualize()` API supporting single numerical, single categorical, numerical + numerical, numerical + categorical (in either order), and categorical + categorical combinations.
-- Focused validation (`core.validator`), pure plot selection (`core.plot_selector`), shared data preparation (`plotting.data_prep`), Matplotlib/Seaborn styling and figure lifecycle (`plotting.styles`), and single/two-column plotting modules (`plotting.numerical`, `plotting.categorical`, `plotting.relationships`).
-- GitHub Actions CI workflow (`.github/workflows/ci.yml`) running Ruff lint, Ruff formatting, and Pytest on Python 3.12.
-
-### Removed
-- Early exploratory automated-EDA, dataset inspection/detection, HTML reporting, JSON serialization, configuration classes, `jinja2` dependency, and optional `scipy` extra outside the focused `0.1.0` visualization scope.
+- Public `explorix.visualize()` API supporting single numerical, single categorical, numerical + numerical, numerical + categorical (in either column order), and categorical + categorical combinations.
+- Intelligent plot selection and safeguards covering constant/empty columns, minimum observations for KDE/regression/violin plots, Top-K + `Other` aggregation with collision-safe label truncation, integer count ticks, constrained figure layouts, and automatic figure display and cleanup.
+- Non-destructive Pandas DataFrame handling supporting missing values (`NaN`, `pd.NA`), infinities, nullable numeric dtypes (`Int64`, `Float64`), unused `Categorical` levels, non-string column labels, and mixed-type category label disambiguation.
+- Dedicated exception hierarchy (`ExplorixError`, `InvalidDataError`, `EmptyDataError`, `ColumnNotFoundError`, `AmbiguousColumnError`, `ConfigurationError`, `VisualizationError`).
+- Runnable quickstart script (`examples/quickstart.py`), test suite, and GitHub Actions CI workflow (`.github/workflows/ci.yml`).
