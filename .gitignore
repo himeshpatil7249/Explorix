@@ -1,0 +1,52 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Distribution / packaging
+build/
+dist/
+wheels/
+
+# Testing & linting caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Temporary / generated chart images and local outputs
+*.png
+*.jpg
+*.jpeg
+*.svg
+explorix_report.html
+reports/
+tmp/
+temp/
+*.log
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+.pypirc
+*.pem
+*.key
+
+# Notebooks / IDE / OS
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
